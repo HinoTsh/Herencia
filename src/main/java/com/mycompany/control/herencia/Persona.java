@@ -1,0 +1,31 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.mycompany.control.herencia;
+
+/**
+ *
+ * @author AJSL
+ */
+public class Persona {
+
+    // Atributos privados
+    private String nombre;
+    private int edad;
+    private String curp;
+
+    // Constructor
+    public Persona(String nombre, int edad, String curp) {
+        this.nombre = nombre;
+        this.edad = edad;
+        this.curp = curp;
+    }
+
+    // Método para mostrar datos
+    public void mostrarDatos() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("CURP: " + curp);
+    }
+}
